@@ -1,0 +1,9 @@
+{
+  "name": "Super Mario Bros con Supabase",
+  "description": "Juego retro de plataformas tipo Mario Bros con autenticación de usuarios, tabla de calificaciones global y estadísticas personales en tiempo real utilizando Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
+
